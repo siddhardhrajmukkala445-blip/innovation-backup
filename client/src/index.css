@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-agri-50 text-slate-900;
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(94, 178, 90, 0.14), transparent 38%),
+      radial-gradient(circle at 88% 14%, rgba(234, 179, 8, 0.11), transparent 34%),
+      radial-gradient(circle at 50% 90%, rgba(190, 154, 101, 0.12), transparent 45%);
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  .agri-container {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .agri-glass {
+    @apply border border-white/70 bg-white/85 backdrop-blur-xl shadow-card-3d;
+  }
+
+  .agri-perspective {
+    perspective: 1100px;
+  }
+
+  .agri-preserve-3d {
+    transform-style: preserve-3d;
+  }
+
+  .agri-iso-plane {
+    transform: rotateX(56deg) rotateZ(-36deg);
+    transform-style: preserve-3d;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-3d,
+  .animate-float-slow,
+  .animate-pulse-soft,
+  .animate-sonar-ping {
+    animation: none !important;
+  }
+}

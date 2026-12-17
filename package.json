@@ -1,0 +1,27 @@
+{
+  "name": "rythuvani-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RythuVani AI — Multilingual AI-powered agriculture and rural prosperity platform",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently --kill-others --kill-others-on-fail -n CLIENT,SERVER -c green,cyan \"npm run dev:client\" \"PORT=5000 DEMO_MODE=true npm run dev:server\"",
+    "dev:client": "npm run dev --workspace=@rythuvani/client",
+    "dev:server": "npm run dev --workspace=@rythuvani/server",
+    "build": "npm run build --workspace=@rythuvani/server && npm run build --workspace=@rythuvani/client",
+    "build:client": "npm run build --workspace=@rythuvani/client",
+    "build:server": "npm run build --workspace=@rythuvani/server",
+    "typecheck": "npm run typecheck --workspace=@rythuvani/server && npm run typecheck --workspace=@rythuvani/client",
+    "start": "npm run start --workspace=@rythuvani/server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}

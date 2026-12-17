@@ -1,0 +1,20 @@
+{
+  "name": "RythuVani AI — రైతు వాణి",
+  "short_name": "RythuVani AI",
+  "description": "Multilingual AI-powered agriculture and rural prosperity platform for small and marginal Indian farmers.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f2f9f1",
+  "theme_color": "#297927",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
